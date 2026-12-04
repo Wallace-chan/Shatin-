@@ -1,5 +1,5 @@
 {
-  "last_hash": "5854f1886f02241e",
+  "last_hash": "c86dd83e5c2dcb30",
   "runs": {
     "2026-06-22_evening": {
       "hash": "6a04dfb65d134788",
@@ -2502,6 +2502,12 @@
       "at": "2026-12-03T18:00:00+08:00",
       "trigger": "schedule",
       "stamp": "2026-12-03_1800"
+    },
+    "2026-12-04_morning": {
+      "hash": "c86dd83e5c2dcb30",
+      "at": "2026-12-04T08:00:00+08:00",
+      "trigger": "schedule",
+      "stamp": "2026-12-04_0800"
     }
   }
 }
