@@ -1,8 +1,8 @@
 {
   "last_hashes": {
-    "zh": "c9693c1e6ad71355",
-    "en": "eb17ed417f4ed39e",
-    "ur": "b03a372e17f90be4"
+    "zh": "88ed88490f6290f5",
+    "en": "de677121703a0ca8",
+    "ur": "bc22ec4507997faf"
   },
   "runs": {
     "2026-07-05_evening": {
@@ -3947,9 +3947,9 @@
     },
     "2026-12-13_morning": {
       "hashes": {
-        "zh": "c9693c1e6ad71355",
-        "en": "eb17ed417f4ed39e",
-        "ur": "b03a372e17f90be4"
+        "zh": "88ed88490f6290f5",
+        "en": "de677121703a0ca8",
+        "ur": "bc22ec4507997faf"
       },
       "at": "2026-12-13T08:10:00+08:00",
       "trigger": "schedule",
